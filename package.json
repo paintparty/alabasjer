@@ -1,0 +1,40 @@
+{
+  "name": "alabasjer",
+  "publisher": "jcoyle",
+  "displayName": "Alabasjer",
+  "description": "Modified Alabaster light and dark themes",
+  "version": "1.0.0",
+  "license": "MIT",
+  "icon": "icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/paintparty/alabasjer"
+  },
+  "engines": {
+    "vscode": "^1.0.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "color theme",
+    "alabaster",
+    "light",
+    "dark"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Alabasjer Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Alabasjer Dark-color-theme.json"
+      },
+      {
+        "label": "Alabasjer Light",
+        "uiTheme": "vs",
+        "path": "./themes/Alabasjer Light-color-theme.json"
+      }
+    ]
+  }
+}
